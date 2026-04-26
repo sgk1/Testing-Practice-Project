@@ -1,0 +1,27 @@
+{
+  "name": "testing-practice-project",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/sgk1/Testing-Practice-Project#readme",
+  "bugs": {
+    "url": "https://github.com/sgk1/Testing-Practice-Project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sgk1/Testing-Practice-Project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watchAll"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.29.0",
+    "@babel/preset-env": "^7.29.2",
+    "babel-jest": "^30.3.0",
+    "jest": "^30.3.0"
+  }
+}
